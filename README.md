@@ -63,7 +63,7 @@ To have an entry on this page, the profile needs to be
 ### CH-47F Chinook
 | Profile | Platform | Comments |
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
-| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's CH-47F Profile](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-C-130J-Profile-by-MadKreator37#the-profile) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
+| ![MadKreator37's Avatar](https://avatars.githubusercontent.com/u/110797278?s=32&v=4)[MadKreator's CH-47F Profile](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/releases/latest)|DCS| [About](https://github.com/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37#the-profile) ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/HeliosProfiles/DCS-CH-47F-Profile-by-MadKreator37/latest/total?style=plastic&label=Latest%20Release%20D%2FL&labelColor=20cd20)|
 
 
 ### F-14 Tomcat

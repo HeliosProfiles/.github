@@ -85,6 +85,8 @@ To have an entry on this page, the profile needs to be
 |-------------------------------------------------------------------|:-----:|---------------------------------------------------------------|
 |[![CZ Avatar](https://github.com/HeliosProfiles/Profiles/assets/18526232/9578fba4-952e-48cd-bfb8-9b699d5e7f4a)](http://www.captzeen.com/helios/index.asp)[Capt Zeen's F-14 profile](https://mega.nz/file/ol0g0S4B#hkSWa0Pi0P1TAK2TktfkDMsEhzUYNqwadrk6YaKxtEc)|DCS|[About](http://www.captzeen.com/helios/F-14.asp)|
 |[![Soyouz2000's Avatar](https://avatars.githubusercontent.com/u/146282794?s=32&v=4)](http://www.captzeen.com/helios/index.asp)[Soyouz2000's F-14 Day/Night Profile](https://mega.nz/file/RQ93kLBB#I4UnhutVmaoxP9gjB9mDI_bhv9E64vN2lYFg_AZttwc)|DCS|
+|[IT Mechanic's F-14 A/B/U JSON Conversion Profile](https://drive.google.com/file/d/1m9jZnIkmAhikZH761v1joMApgAkHzPyA/view)|DCS|
+
 
 ### F-15C Eagle
 | Profile | Platform | Comments |
